@@ -20,9 +20,27 @@ class Student {
 }
 
 List<Student> students = [
-  Student(id: 'S001', name: 'Alice Johnson', age: 20, major: 'Computer Science', gpa: 3.8),
-  Student(id: 'S002', name: 'Bob Smith', age: 22, major: 'Mathematics', gpa: 3.5),
-  Student(id: 'S003', name: 'Charlie Brown', age: 21, major: 'Physics', gpa: 3.9),
+  Student(
+    id: 'S001',
+    name: 'Alice Johnson',
+    age: 20,
+    major: 'Computer Science',
+    gpa: 3.8,
+  ),
+  Student(
+    id: 'S002',
+    name: 'Bob Smith',
+    age: 22,
+    major: 'Mathematics',
+    gpa: 3.5,
+  ),
+  Student(
+    id: 'S003',
+    name: 'Charlie Brown',
+    age: 21,
+    major: 'Physics',
+    gpa: 3.9,
+  ),
   Student(id: 'S004', name: 'Diana Prince', age: 23, major: 'Chemistry'),
-  Student(id: 'S005', name: 'Ethan Hunt', age: 20, major: 'Biology', gpa: 3.7)
+  Student(id: 'S005', name: 'Ethan Hunt', age: 20, major: 'Biology', gpa: 3.7),
 ];
